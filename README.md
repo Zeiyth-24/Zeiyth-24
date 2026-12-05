@@ -39,7 +39,7 @@ Currently open to **AI/ML Engineer, Data Science, and Software Engineering Inter
 ---
 
 ## Beyond Code
-- **Technical Facilitator — Google Cloud Developer Festival Bandung:** Facilitating hands-on Google Cloud Codelabs and live-debugging AI & multi-agent workflows for 400+ attendees.
+- **Technical Facilitator — Google Cloud Developer Festival Bandung:** Facilitating hands-on Google Cloud Codelabs and live-debugging AI & multi-agent workflows for 280+ attendees.
 - **Leadership & Visual Design:** Led on-site operations in Banda Neira with Global Youth Ambassador and managed visual design campaigns across youth/social organizations for 1.5+ years.
 
 ---

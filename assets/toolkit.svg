@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="142" viewBox="0 0 1200 142">
+<title>Tools I use</title>
+<rect width="1200" height="142" rx="14" fill="#F5F0E4"/>
+<g transform="translate(100 52)">
+<g fill="none" stroke="#b34226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-14 -11L-27 0l13 11M14 -11L27 0 14 11M6 -22L-6 22"/>
+</g>
+<text text-anchor="middle" y="60" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#182953">Python</text>
+</g>
+<g transform="translate(300 52)">
+<path d="M-100 -24V62" stroke="#182953" opacity=".24"/>
+<g fill="none" stroke="#b34226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 -24L-15 -9A21 21 0 1 0 15 -9"/>
+<circle cx="10" cy="-15" r="2.5" fill="#b34226"/>
+</g>
+<text text-anchor="middle" y="60" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#182953">PyTorch</text>
+</g>
+<g transform="translate(500 52)">
+<path d="M-100 -24V62" stroke="#182953" opacity=".24"/>
+<g fill="none" stroke="#b34226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -14L0 0 -18 14M18 -14L0 0 18 14M-18 -14H18M-18 14H18"/>
+<circle cx="-18" cy="-14" r="5" fill="#F5F0E4"/>
+<circle cx="-18" cy="14" r="5" fill="#F5F0E4"/>
+<circle cx="18" cy="-14" r="5" fill="#F5F0E4"/>
+<circle cx="18" cy="14" r="5" fill="#F5F0E4"/>
+<circle cx="0" cy="0" r="5" fill="#F5F0E4"/>
+</g>
+<text text-anchor="middle" y="60" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#182953">Transformers</text>
+</g>
+<g transform="translate(700 52)">
+<path d="M-100 -24V62" stroke="#182953" opacity=".24"/>
+<g fill="none" stroke="#b34226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cy="-15" rx="20" ry="7"/>
+<path d="M-20 -15V15A20 7 0 0 0 20 15V-15M-20 0A20 7 0 0 0 20 0"/>
+</g>
+<text text-anchor="middle" y="60" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#182953">SQL</text>
+</g>
+<g transform="translate(900 52)">
+<path d="M-100 -24V62" stroke="#182953" opacity=".24"/>
+<g fill="none" stroke="#b34226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 -24L21 -12V12L0 24 -21 12V-12ZM-21 -12L0 0 21 -12M0 0V24"/>
+</g>
+<text text-anchor="middle" y="60" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#182953">ONNX</text>
+</g>
+<g transform="translate(1100 52)">
+<path d="M-100 -24V62" stroke="#182953" opacity=".24"/>
+<g fill="none" stroke="#b34226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-14 14A12 12 0 0 1 -15 -10A17 17 0 0 1 17 -6A10 10 0 0 1 17 14Z"/>
+</g>
+<text text-anchor="middle" y="60" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#182953">Google Cloud</text>
+</g>
+</svg>

@@ -1,50 +1,51 @@
-# Hi, I'm Zufar Ahmad Maulidy
+<img src="assets/editorial.svg" width="100%" alt="Zufar Ahmad Maulidy — AI/ML Engineering and Graphic Design · Bandung, Indonesia">
 
-Computer Science student at **Universitas Pendidikan Indonesia (UPI)** focused on **AI/ML Engineering**, building deep learning, multimodal computer vision, LLM/multi-agent NLP, and data engineering systems with an emphasis on **leakage-free evaluation, error analysis, probability calibration, and efficiency-accuracy trade-offs**.
+I study Computer Science at **Universitas Pendidikan Indonesia**. I build language and vision systems, then test where they fail. My recent work explores how to check an answer against its sources and how to run image models offline.
 
-Currently open to **AI/ML Engineer, Data Science, and Software Engineering Internships**.
+**Open to internships** in AI/ML engineering, data science and software engineering.  
+[LinkedIn](https://www.linkedin.com/in/zufarahmad/) &nbsp; · &nbsp; [Email](mailto:zam484068@gmail.com) &nbsp; · &nbsp; [All repositories](https://github.com/Zeiyth-24?tab=repositories)
 
----
+## 01 &nbsp; Selected work
 
-## Featured AI/ML & LLM Projects
+### [GeoEcon-Agent v2](https://github.com/Zeiyth-24/geoecon-agent) &nbsp; / &nbsp; Language systems
 
-| Project | Domain | Core Stack | Key Verified Results |
-| :--- | :--- | :--- | :--- |
-| **[GeoEcon-Agent: Multi-Agent Trade Intelligence](https://github.com/Zeiyth-24/geoecon-agent)** | Multi-Agent NLP, Hybrid RAG, MCP & QLoRA | Python, Qwen2.5-3B QLoRA, Qdrant (BGE + BM25), MCP, DuckDB, Streamlit | **90.99% Macro-F1** (+62.61 vs base on 660 anti-leakage WTO docs, 0.96% params); local 3B QLoRA hit **92.27% Macro-F1 at 985 ms (3.6× faster than cloud prompting)**; **80% Multi-Agent win rate** vs single-agent baseline (4.60 vs 3.60 faithfulness) |
-| **[ISIC 2024 SLICE-3D Multimodal Skin Cancer Detection](https://github.com/Zeiyth-24/isic2024-modern-cnn-vit)** ([Live ONNX Demo](https://dermatriage.vercel.app)) | Medical CV, ViT vs CNN & Multimodal GBDT | PyTorch (`timm`), EVA02, ConvNeXt, EfficientNetV2, CatBoost, LightGBM, SHAP, ONNX Web | **0.1757 pAUC@80% / 0.9706 AUROC** across **401,059 images** (5-fold patient-grouped OOF + 8× TTA + Ugly Duckling features; **97.02% Spec@TPR80**, isotonic Brier `0.00091`) + zero-server **9.5 MB MobileNetV4 ONNX + Live CAM** PWA |
-| **[ThoraxAI: Multi-Label Chest X-Ray Diagnostic Engine](https://github.com/Zeiyth-24/thoraxai-cxr-diagnostic)** | Medical Computer Vision & XAI | PyTorch, DenseNet-121, OpenCV, Grad-CAM, Gradio | **0.8326 Mean ROC-AUC** across 14 pathologies on **112,120 NIH images** (patient-aware split, zero overlap) + zero-shot multi-scale resolution study (`21.28 ms/img`) |
-| **[Indonesian Cyberbullying & FAQ Benchmark](https://github.com/Zeiyth-24/indo-cyberbullying-architecture-benchmark)** | Applied NLP & Transformers | PyTorch, Hugging Face (IndoBERT), Keras (RNN/LSTM/Bi-LSTM) | **IndoBERT F1 0.9186** vs. Bi-LSTM `0.8807` vs. LSTM `0.8668` vs. SimpleRNN `0.8509` + token-by-token hidden-state trap, sarcasm stress test, & FAQ Retrieval (**ROUGE-1 0.9630**) |
-| **[Telco Customer Churn Risk Engine](https://github.com/Zeiyth-24/telco-churn-risk-engine)** | Tabular ML & Calibration | R (`tidyverse`, `ggplot2`), PyTorch MLP, scikit-learn | Chi-Square, Mann-Whitney & IV tests + Classical vs. MLP benchmark (**63.87% F1**, **84.21% ROC-AUC**) + **Platt Calibration** (Brier `0.1661 -> 0.1380`) & 3 Risk Zones |
-| **[Indonesian Wikipedia N-Gram Language Model](https://github.com/Zeiyth-24/idwiki-ngram-lm-from-scratch)** | Statistical NLP (From Scratch) | Pure Python, Streaming XML, Integer Hashing | **100% Indonesian Wikipedia dump** (670,729 articles, **135.7M tokens**), 99.88% sparsity, Test Perplexity cut from `inf` -> `1,608` (Add-1) -> `404.48` (Kneser-Ney) -> **353.86** (Trigram Interpolation) |
+How can a research assistant tell when a trade agreement doesn’t support a claim? I built a local system of nine agents that retrieves treaty provisions, checks legal exceptions and cites evidence in English and Indonesian.
 
----
+Across **16 bilingual test cases**, the system scored **90.63% on factual correctness**, up from 51.04% for standalone Qwen2.5-7B without the dataset. Retrieval and verification increased average response time from 13 to 40 seconds.
 
-## Systems, Security & Data Engineering Projects
+### [DermaTriage](https://github.com/Zeiyth-24/isic2024-modern-cnn-vit) &nbsp; / &nbsp; Computer vision
 
-| Project | Domain | Highlights |
-| :--- | :--- | :--- |
-| **[EMVCo/QRIS Dynamic Injection & Compliance ADR](https://github.com/Zeiyth-24/qris-dynamic-injection-compliance-adr)** | Payment Security & Data Governance | EMVCo MPM TLV & CRC-16 threat model, Bank Indonesia compliance audit (`PADG/PBI/UU PDP/UU ITE`), SNAP BI blueprint, and sanitized sandbox app |
-| **[Alumni Donation Automation Platform](https://github.com/Zeiyth-24/alumni-donation-automation)** | Serverless Data & Transparency | Governance-first multi-bank & Gmail mutation ledger, dual-site isolation, UU PDP PII masking, and Looker Studio BI |
-| **[Library Clearance Letter Automation (FPMIPA UPI)](https://github.com/Zeiyth-24/library-clearance-automation)** | Workflow Automation & Auth | `@upi.edu` Google Identity Services auth, `LockService` concurrency-safe numbering, automated PDF generation, and public QR verification portal |
+I tested whether comparing a skin lesion with others from the same patient improves classification. On **401,059 images** from ISIC 2024, adding metadata and patient-relative features raised partial AUC from **0.1636 to 0.1757** at ≥80% sensitivity. Each patient’s images stayed in one validation fold.
 
----
+The [web demo](https://dermatriage.vercel.app) and [offline Android app](https://github.com/Zeiyth-24/isic2024-modern-cnn-vit#dermatriage-android-v05) use a separate image-only MobileNetV4 model. Both are research prototypes for non-clinical use.
 
-## Technical Stack
+## 02 &nbsp; Project index
 
-- **AI, Deep Learning & LLMs:** Python, PyTorch (`timm`, Grad-CAM), Hugging Face Transformers, Unsloth / QLoRA (PEFT), Ollama / GGUF, ONNX Runtime Web, Qdrant Hybrid Search (BGE + BM25), MCP, scikit-learn, CatBoost, LightGBM, XGBoost, SHAP, OpenCV
-- **Data & Analytics:** R (`tidyverse`, `ggplot2`), SQL, DuckDB, NumPy, Pandas, Statistical Hypothesis Testing, Probability Calibration, Looker Studio
-- **Cloud & Engineering:** Google Cloud Platform (GCP), Streamlit, Git/GitHub, Linux, Java (OOP/MVP), JavaScript, Google Apps Script, Netlify
-- **Visual Communication:** Adobe Photoshop, Premiere Pro, Technical Architecture Diagramming & Data Storytelling
+| Project | What I explored |
+| :--- | :--- |
+| [ThoraxAI](https://github.com/Zeiyth-24/thoraxai-cxr-diagnostic) | Classified 14 chest X-ray findings with DenseNet-121 and achieved **0.8326 mean ROC-AUC** on a patient-separated validation set. |
+| [Indonesian NLP](https://github.com/Zeiyth-24/indo-cyberbullying-architecture-benchmark) | Compared seven architectures for cyberbullying detection. IndoBERT reached **0.9186 F1** but still struggled with subtle sarcasm. |
+| [Telco churn](https://github.com/Zeiyth-24/telco-churn-risk-engine) | Used Platt calibration to reduce a neural network’s Brier score from **0.1661 to 0.1380**. |
+| [Indonesian Wikipedia](https://github.com/Zeiyth-24/idwiki-ngram-lm-from-scratch) | Built a pure Python language model on **135.7M tokens** and compared smoothing methods. |
+| [QRIS design study](https://github.com/Zeiyth-24/qris-dynamic-injection-compliance-adr) | Documented why the donation platform kept client-side QR generation in a sandbox. |
+| [Alumni donations](https://github.com/Zeiyth-24/alumni-donation-automation) | Reconciled bank notifications in Google Sheets while keeping donor and administrator views separate. |
+| [Library clearance](https://github.com/Zeiyth-24/library-clearance-automation) | Automated PDF letters for FPMIPA UPI with unique numbering and public QR verification. |
 
----
+## 03 &nbsp; Toolkit
 
-## Beyond Code
-- **Technical Facilitator — Google Cloud Developer Festival Bandung:** Facilitating hands-on Google Cloud Codelabs and live-debugging AI & multi-agent workflows for 280+ attendees.
-- **Leadership & Visual Design:** Led on-site operations in Banda Neira with Global Youth Ambassador and managed visual design campaigns across youth/social organizations for 1.5+ years.
+<img src="assets/toolkit.svg" width="100%" alt="Python, PyTorch, Hugging Face Transformers, SQL, ONNX and Google Cloud">
 
----
+<details>
+<summary>More tools and methods</summary>
 
-## Connect
-- **LinkedIn:** [linkedin.com/in/zufarahmad](https://www.linkedin.com/in/zufarahmad/)
-- **Email:** [zam484068@gmail.com](mailto:zam484068@gmail.com)
-- **Location:** Bandung, Indonesia
+- **Modeling** · OpenCV, scikit-learn, CatBoost, LightGBM, XGBoost, SHAP, Grad-CAM
+- **Language systems** · QLoRA, Ollama, Qdrant, BM25, MCP
+- **Data** · R, tidyverse, DuckDB, NumPy, pandas, Looker Studio
+- **Development** · Git, Linux, Java, JavaScript, Streamlit, Google Apps Script
+- **Visual design** · Adobe Photoshop, Affinity, Premiere Pro
+
+</details>
+
+## 04 &nbsp; Beyond code
+
+I lead a four-person design team at **StudentsxCEOs Bandung**. I’ve also facilitated Google Cloud Codelabs for **280+ participants** in Bandung and led **15 delegates** on community projects in Banda Neira.

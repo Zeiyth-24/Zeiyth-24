@@ -1,51 +1,49 @@
-<img src="assets/editorial.svg" width="100%" alt="Zufar Ahmad Maulidy — AI/ML Engineering and Graphic Design · Bandung, Indonesia">
+<img src="assets/ai-ml.webp" width="100%" alt="Zufar Ahmad Maulidy · AI/ML Engineering">
 
-I study Computer Science at **Universitas Pendidikan Indonesia**. I build language and vision systems, then test where they fail. My recent work explores how to check an answer against its sources and how to run image models offline.
+I study Computer Science at **Universitas Pendidikan Indonesia**. I build language and vision systems in Python and PyTorch. I’m especially interested in how much accuracy a model gains from extra context and what that costs in latency.
 
-**Open to internships** in AI/ML engineering, data science and software engineering.  
-[LinkedIn](https://www.linkedin.com/in/zufarahmad/) &nbsp; · &nbsp; [Email](mailto:zam484068@gmail.com) &nbsp; · &nbsp; [All repositories](https://github.com/Zeiyth-24?tab=repositories)
+I’m looking for **AI/ML engineering, data science and software engineering internships**.
 
-## 01 &nbsp; Selected work
+[LinkedIn](https://www.linkedin.com/in/zufarahmad/) · [Email](mailto:zam484068@gmail.com) · [Repositories](https://github.com/Zeiyth-24?tab=repositories)
 
-### [GeoEcon-Agent v2](https://github.com/Zeiyth-24/geoecon-agent) &nbsp; / &nbsp; Language systems
+## Selected projects
 
-How can a research assistant tell when a trade agreement doesn’t support a claim? I built a local system of nine agents that retrieves treaty provisions, checks legal exceptions and cites evidence in English and Indonesian.
+### [GeoEcon-Agent v2](https://github.com/Zeiyth-24/geoecon-agent)
 
-Across **16 bilingual test cases**, the system scored **90.63% on factual correctness**, up from 51.04% for standalone Qwen2.5-7B without the dataset. Retrieval and verification increased average response time from 13 to 40 seconds.
+I built a local research assistant for trade policy questions in Indonesian and English. Nine agents work together to find treaty provisions, check exceptions and link each claim to a source.
 
-### [DermaTriage](https://github.com/Zeiyth-24/isic2024-modern-cnn-vit) &nbsp; / &nbsp; Computer vision
+In 16 test scenarios, the full system scored **90.63% on factual correctness**. Standalone Qwen2.5-7B without the reference dataset scored 51.04%. The full system took 40 seconds per answer on average, compared with 13 seconds for the baseline.
 
-I tested whether comparing a skin lesion with others from the same patient improves classification. On **401,059 images** from ISIC 2024, adding metadata and patient-relative features raised partial AUC from **0.1636 to 0.1757** at ≥80% sensitivity. Each patient’s images stayed in one validation fold.
+### [DermaTriage](https://github.com/Zeiyth-24/isic2024-modern-cnn-vit)
 
-The [web demo](https://dermatriage.vercel.app) and [offline Android app](https://github.com/Zeiyth-24/isic2024-modern-cnn-vit#dermatriage-android-v05) use a separate image-only MobileNetV4 model. Both are research prototypes for non-clinical use.
+I tested whether comparing lesions from the same patient improves classification. Across **401,059 images** from ISIC 2024, adding clinical metadata and patient-relative features raised partial AUC from **0.1636 to 0.1757** at ≥80% sensitivity. I kept each patient’s images in a single validation fold.
 
-## 02 &nbsp; Project index
+For the [browser demo](https://dermatriage.vercel.app) and [offline Android app](https://github.com/Zeiyth-24/isic2024-modern-cnn-vit#dermatriage-android-v05), I used a smaller, image-only MobileNetV4 model. Both are research prototypes for non-clinical use.
 
-| Project | What I explored |
+## More engineering work
+
+| Repository | What I built or tested |
 | :--- | :--- |
-| [ThoraxAI](https://github.com/Zeiyth-24/thoraxai-cxr-diagnostic) | Classified 14 chest X-ray findings with DenseNet-121 and achieved **0.8326 mean ROC-AUC** on a patient-separated validation set. |
-| [Indonesian NLP](https://github.com/Zeiyth-24/indo-cyberbullying-architecture-benchmark) | Compared seven architectures for cyberbullying detection. IndoBERT reached **0.9186 F1** but still struggled with subtle sarcasm. |
-| [Telco churn](https://github.com/Zeiyth-24/telco-churn-risk-engine) | Used Platt calibration to reduce a neural network’s Brier score from **0.1661 to 0.1380**. |
-| [Indonesian Wikipedia](https://github.com/Zeiyth-24/idwiki-ngram-lm-from-scratch) | Built a pure Python language model on **135.7M tokens** and compared smoothing methods. |
-| [QRIS design study](https://github.com/Zeiyth-24/qris-dynamic-injection-compliance-adr) | Documented why the donation platform kept client-side QR generation in a sandbox. |
-| [Alumni donations](https://github.com/Zeiyth-24/alumni-donation-automation) | Reconciled bank notifications in Google Sheets while keeping donor and administrator views separate. |
-| [Library clearance](https://github.com/Zeiyth-24/library-clearance-automation) | Automated PDF letters for FPMIPA UPI with unique numbering and public QR verification. |
+| [ThoraxAI](https://github.com/Zeiyth-24/thoraxai-cxr-diagnostic) | Trained DenseNet-121 to identify 14 chest X-ray findings. Mean ROC-AUC reached 0.8326 with no patients shared between training and validation. |
+| [Indonesian NLP](https://github.com/Zeiyth-24/indo-cyberbullying-architecture-benchmark) | Compared seven models for cyberbullying detection. IndoBERT scored 0.9186 F1 but still missed subtle sarcasm. |
+| [Telco churn](https://github.com/Zeiyth-24/telco-churn-risk-engine) | Calibrated a PyTorch model with Platt scaling, reducing its Brier score from 0.1661 to 0.1380. |
+| [Indonesian Wikipedia](https://github.com/Zeiyth-24/idwiki-ngram-lm-from-scratch) | Built an n-gram language model from scratch in Python using 135.7 million training tokens. |
+| [Alumni donations](https://github.com/Zeiyth-24/alumni-donation-automation) | Automated bank notification reconciliation in Google Sheets with separate donor and administrator views. |
+| [Library clearance](https://github.com/Zeiyth-24/library-clearance-automation) | Automated PDF generation, concurrent letter numbering and QR verification for FPMIPA UPI. |
+| [QRIS architecture](https://github.com/Zeiyth-24/qris-dynamic-injection-compliance-adr) | Documented the security risks that kept a payment prototype out of production. |
 
-## 03 &nbsp; Toolkit
+## Technical experience
+
+I facilitated **Google Cloud Codelabs for 280+ participants**, helping them build multi-agent workflows and debug API configuration and deployment errors.
+
+<details>
+<summary>Tools and frameworks</summary>
 
 <img src="assets/toolkit.svg" width="100%" alt="Python, PyTorch, Hugging Face Transformers, SQL, ONNX and Google Cloud">
 
-<details>
-<summary>More tools and methods</summary>
-
-- **Modeling** · OpenCV, scikit-learn, CatBoost, LightGBM, XGBoost, SHAP, Grad-CAM
+- **Machine learning** · scikit-learn, OpenCV, CatBoost, LightGBM, XGBoost, SHAP, Grad-CAM
 - **Language systems** · QLoRA, Ollama, Qdrant, BM25, MCP
-- **Data** · R, tidyverse, DuckDB, NumPy, pandas, Looker Studio
-- **Development** · Git, Linux, Java, JavaScript, Streamlit, Google Apps Script
-- **Visual design** · Adobe Photoshop, Affinity, Premiere Pro
+- **Data** · R, DuckDB, NumPy, pandas, Looker Studio
+- **Software development** · Git, Linux, Java, JavaScript, Streamlit, Google Apps Script
 
 </details>
-
-## 04 &nbsp; Beyond code
-
-I lead a four-person design team at **StudentsxCEOs Bandung**. I’ve also facilitated Google Cloud Codelabs for **280+ participants** in Bandung and led **15 delegates** on community projects in Banda Neira.
